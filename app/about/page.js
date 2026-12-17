@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { PageTop, Head, Pillars, Why, ContactCta } from "../../components/Blocks";
+export const metadata = { title: "About Us", description: "Technology and digital solutions for individuals, startups, SMEs and established organisations." };
+export default function Page() {
+  return (<><PageTop title="About Us" text="Technology and digital solutions for individuals, startups, SMEs and established organisations." /><section className="sec"><div className="wrap grid g2"><div><h2>Who we are</h2><p className="lead">001TechIQ (registered as D001TechIQ) was founded by Abel Charles to make technology practical, useful and accessible. We work across automation, analytics and digital growth so clients can improve efficiency, decide with confidence and grow online.</p><p className="lead"><span className="ph">Placeholder</span> Add the founder story, mission, vision and values here.</p></div><div className="card"><h3>Our approach</h3><p>Understand the business, choose the right tool, deliver clearly and transfer skills to your team.</p></div></div></section><section className="sec soft"><div className="wrap"><Head title="Three pillars" /><Pillars /></div></section><section className="sec"><div className="wrap"><Head title="Why choose 001TechIQ" /><Why /></div></section><ContactCta /></>);
+}
